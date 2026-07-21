@@ -1,0 +1,33 @@
+Esta idea de EcoConecta mediante WhatsApp es brillante y resuelve un problema crítico en las hackathones: la fricción de adopción. No obligar al usuario a descargar una aplicación nueva y aprovechar un canal que ya utiliza a diario multiplica las probabilidades reales de uso.
+
+Para que puedas alinearla perfectamente con los puntos de evaluación que te exigen en la rúbrica (la misma imagen que revisamos antes), aquí tienes la estructura exacta desarrollada bajo este enfoque de plataforma que conecta oferta y demanda de residuos:
+
+1. Problema Identificado
+En distritos masivos como San Juan de Lurigancho, miles de hogares, colegios y pequeños comercios generan residuos aprovechables, pero existe una desconexión en la cadena. Las personas desconocen los puntos de acopio, las rutas o qué reciclador formal puede pasar por sus zonas. Debido a esta falta de un canal directo y accesible, el material reciclable termina mezclándose con la basura común o abandonado en espacios públicos, generando botaderos informales.
+
+2. Usuario Objetivo
+Oferta (Generadores): Hogares, colegios, pequeñas industrias y talleres locales que generan residuos valorizables (papel, cartón, plástico, electrónicos).
+
+Demanda (Receptores): Recicladores formales y centros de acopio autorizados que necesitan un flujo constante y predecible de material para operar.
+
+3. Solución Propuesta
+EcoConecta: Un chatbot inteligente en WhatsApp que actúa como un puente directo (un "Marketplace" de residuos) entre quienes generan los materiales y quienes necesitan recuperarlos. Sin necesidad de descargar aplicaciones pesadas, el usuario interactúa mediante una conversación natural enviando su ubicación para recibir rutas, puntos cercanos de acopio o coordinar directamente el recojo con un reciclador formal.
+
+4. Funcionamiento de la Solución
+El flujo técnico y operativo se ejecuta de forma automatizada:
+
+Interacción por WhatsApp (Frontend natural): El usuario escribe sus consultas habituales (ej. "¿Dónde reciclo botellas plásticas?" o "Tengo cartón acumulado").
+
+Procesamiento y Geolocalización (Middleware): El chatbot procesa el mensaje, lee la ubicación compartida del usuario y cruza las coordenadas con una base de datos geoespacial de centros de acopio y recicladores formales registrados.
+
+Emparejamiento de Oferta y Demanda: El sistema conecta al generador con el reciclador más cercano disponible, enviando una alerta o facilitando el contacto directo para asegurar la recolección efectiva del material antes de que acabe en la calle.
+
+5. Impacto Esperado y relación con el ODS asignado
+Relación ODS 11 (Ciudades y Comunidades Sostenibles): Promueve una gestión de residuos municipal eficiente, inclusiva y sostenible, apoyando la economía circular urbana.
+
+Impacto: Reducción drástica de la acumulación de basura en calles de San Juan de Lurigancho, formalización de la cadena de reciclaje e incremento medible del volumen de residuos valorizados.
+
+6. Modelo de Sostenibilidad o Negocio
+Comisiones por Transacción o Match: Un modelo B2B donde los centros de acopio o empresas recicladoras más grandes aportan una tarifa sostenible por recibir leads calificados y constantes de material reciclado acopiado por los ciudadanos.
+
+Alianzas Institucionales / ESG: Financiamiento a través de marcas corporativas interesadas en mejorar sus indicadores ambientales financiando la tecnología y la difusión del canal de WhatsApp.

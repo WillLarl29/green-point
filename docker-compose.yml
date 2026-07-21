@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: ./greenpoint-backend
+    ports:
+      - "4000:4000"
+    environment:
+      DATABASE_URL: file:/app/data/dev.db
+      PORT: 4000
+    volumes:
+      - backend_data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./greenpoint-frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:4000
+    ports:
+      - "3000:3000"
+    environment:
+      API_URL_INTERNAL: http://backend:4000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_data:

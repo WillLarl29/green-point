@@ -1,0 +1,33 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum Plan {
+  GRATIS
+  DESTACADO
+  ALIADO
+  RECOMENDADO
+}
+
+model RecyclingCenter {
+  id        Int      @id @default(autoincrement())
+  nombre    String
+  materiales String  // lista separada por comas, ej: "papel,carton,plastico"
+  lat       Float
+  lng       Float
+  horario   String
+  contacto  String
+  plan      Plan     @default(GRATIS)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
