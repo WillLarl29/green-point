@@ -7,14 +7,18 @@ const MATERIALES_FRECUENTES = ["Plástico", "Cartón", "Vidrio", "Electrónicos"
 
 export default function RegistroCiudadanoModal({
   onClose,
+  onSuccess,
 }: {
   onClose: () => void;
+  onSuccess?: (nombre: string) => void;
 }) {
   const [enviado, setEnviado] = useState(false);
+  const [nombre, setNombre] = useState("");
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     setEnviado(true);
+    onSuccess?.(nombre || "Ciudadano");
   }
 
   return (
@@ -33,6 +37,8 @@ export default function RegistroCiudadanoModal({
             <input
               type="text"
               required
+              value={nombre}
+              onChange={(e) => setNombre(e.target.value)}
               className="w-full rounded-lg border border-zinc-300 px-3 py-2 text-zinc-900 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50"
             />
           </div>

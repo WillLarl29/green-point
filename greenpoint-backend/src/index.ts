@@ -13,5 +13,5 @@ app.get("/health", (_req, res) => res.json({ status: "ok" }));
 app.use("/api/centros", centrosRouter);
 
 app.listen(port, () => {
-  console.log(`GreenPoint backend escuchando en http://localhost:${port}`);
+  console.log(`EcoMapa backend escuchando en http://localhost:${port}`);
 });

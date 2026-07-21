@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GreenPoint — Encuentra dónde reciclar",
+  title: "EcoMapa — Encuentra dónde reciclar",
   description:
     "Plataforma que conecta generadores de residuos con centros de reciclaje en San Juan de Lurigancho.",
 };
